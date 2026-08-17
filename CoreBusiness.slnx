@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="CoreBusiness.Api/CoreBusiness.Api.csproj" />
+  <Project Path="CoreBusiness.Application/CoreBusiness.Application.csproj" />
+  <Project Path="CoreBusiness.Domain/CoreBusiness.Domain.csproj" />
+  <Project Path="CoreBusiness.Infrastructure/CoreBusiness.Infrastructure.csproj" />
+</Solution>
